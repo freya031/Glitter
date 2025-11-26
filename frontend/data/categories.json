@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Earrings",
+    "slug": "earrings",
+    "description": "Elegant earrings from classic studs to statement drops",
+    "created_at": "2025-11-14T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Rings",
+    "slug": "rings",
+    "description": "Exquisite rings for every occasion",
+    "created_at": "2025-11-14T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Bracelets",
+    "slug": "bracelets",
+    "description": "Beautiful bracelets to adorn your wrist",
+    "created_at": "2025-11-14T00:00:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Necklaces",
+    "slug": "necklaces",
+    "description": "Stunning necklaces to complete your look",
+    "created_at": "2025-11-14T00:00:00Z"
+  }
+]
